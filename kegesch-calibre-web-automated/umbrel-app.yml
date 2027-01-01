@@ -44,4 +44,25 @@ path: ""
 defaultUsername: "admin"
 defaultPassword: "admin123"
 torOnly: false
+releaseNotes: >-
+  Calibre-Web Automated 5.0.0 is a drop-in upgrade: your library, users and settings carry over.
+  Back up /config (at least app.db) and your library's metadata.db before updating.
+
+
+  Highlights:
+
+    - Completely new web app with light and dark themes (installs as PWA)
+    - Automatic series tracking and upcoming book alerts
+    - Per-user libraries, plus family and child accounts
+    - Non-destructive ingest via an originals folder (defaults to /config/originals)
+    - Much faster ingest, rewritten KOReader/Kobo sync and a new web reader
+    - Metadata manager, notifications (Telegram, ntfy, Apprise) and built-in wiki
+
+
+  Breaking changes: the classic interface is gone and linuxserver-style customizations
+  (DOCKER_MODS, custom-cont-init.d) no longer work. CWA now checks for updates once a day;
+  this can be turned off under Settings > Updates.
+
+
+  Full release notes: https://github.com/crocodilestick/Calibre-Web-Automated/releases/tag/v5.0.0
 submitter: kegesch
